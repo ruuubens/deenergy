@@ -1,0 +1,5 @@
+{
+  "name": "DE Renewable Signal (80339)",
+  "description": "Displays the renewable share of electricity and traffic-light signal for Germany (postal code 80339) between 08:00 and 23:00 CET using energy-charts.info.",
+  "requestFramePermissions": []
+}

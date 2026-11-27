@@ -37,9 +37,15 @@ jobs:
         with:
           name: api-data
           path: ./data
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dependencies
+        run: npm install
       - name: Build HTML
         run: |
-          python3 scripts/build_html.py --input ./data/api_response.json --output ./dist/de_renewable_signal.html --postal-code 80339
+          npx tsx scripts/build_html.ts --input ./data/api_response.json --output ./dist/de_renewable_signal.html --postal-code 80339
           cp ./dist/de_renewable_signal.html ./dist/index.html
       - name: Upload HTML artifact
         uses: actions/upload-artifact@v7
